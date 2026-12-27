@@ -8,9 +8,9 @@ A 12-minute Hindi documentary edit for the creator's own narration. The preview 
 2. Pushes and pull requests run **Check edit**. For a video, open **Actions → Render Gold → Run workflow**. Start with **preview** for the first 30 seconds. Check your Actions minutes and spending limits before selecting **full**. Both options use hosted Linux runners.
 3. Download **Gold-preview** or **Gold-full** from the run's **Artifacts** section within seven days. Extract the ZIP for a 1080p30 H.264 MP4 with AAC sound. The workflow does not publish externally.
 
-The full job renders 24 silent 900-frame segments, up to four at once. Each worker uses two browser tabs and the live Three.js scenes. Local Blender plates are ignored. Assembly regenerates music, ambience and foley from `sound.mjs` and mixes them once across the timeline. Narration is excluded. FFprobe checks video dimensions, rate, frame count and audio duration before upload.
+The full job renders 12 silent 1,800-frame segments, up to twelve at once. Each worker uses two browser tabs and the live Three.js scenes. Local Blender plates are ignored. Assembly regenerates music, ambience and foley from `sound.mjs` and mixes them once across the timeline. Narration is excluded. FFprobe checks video dimensions, rate, frame count and audio duration before upload.
 
-If a worker fails, use **Re-run failed jobs** within two days while successful segment artifacts are available. After that, rerun the entire workflow. A changed timeline length requires updating the part count in `.github/workflows/render.yml` and the timeline assertions in `tests/check.mjs`.
+If a worker fails, use **Re-run failed jobs** within two days while successful segment artifacts are available. After that, rerun the entire workflow. A changed timeline length requires updating the chunk ranges and duration in `.github/workflows/render.yml` and the timeline assertions in `tests/check.mjs`.
 
 ## Watch in Studio
 

@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       target:
-        description: Output (full uses 24 cloud render jobs)
+        description: Output (full uses 12 cloud render jobs)
         required: true
         type: choice
         default: preview
@@ -13,34 +13,14 @@ permissions:
   contents: read
 
 jobs:
-  checks:
-    uses: ./.github/workflows/checks.yml
-
-  plan:
-    needs: checks
-    runs-on: ubuntu-24.04
-    outputs:
-      parts: ${{ steps.plan.outputs.parts }}
-    steps:
-      - id: plan
-        env:
-          TARGET: ${{ inputs.target }}
-        run: |
-          case "$TARGET" in
-            preview) echo 'parts=[0]' ;;
-            full) echo "parts=[$(seq -s, 0 23)]" ;;
-            *) exit 1 ;;
-          esac >> "$GITHUB_OUTPUT"
-
   render:
-    needs: plan
     runs-on: ubuntu-24.04
-    timeout-minutes: 180
+    timeout-minutes: 360
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 12
       matrix:
-        part: ${{ fromJSON(needs.plan.outputs.parts) }}
+        part: ${{ fromJSON(inputs.target == 'full' && '[0,1,2,3,4,5,6,7,8,9,10,11]' || '[0]') }}
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
@@ -48,15 +28,16 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - name: Render 900 silent frames
+      - name: Render chunk
         env:
           PART: ${{ matrix.part }}
         run: |
-          first=$((PART * 900))
-          last=$((first + 899))
+          first=$((PART * 1800))
+          last=$((first + 1799))
+          if [[ "${{ inputs.target }}" == preview ]]; then last=899; fi
           file=$(printf 'part-%02d.mp4' "$PART")
           ./node_modules/.bin/remotion render src/index.tsx Gold "$file" \
-            --frames="$first-$last" --codec=h264 --crf=17 --muted \
+            --frames="$first-$last" --codec=h264 --crf=17 --x264-preset=veryfast --muted \
             --gl=swangle --concurrency=2 --timeout=120000
       - uses: actions/upload-artifact@v6
         with:
@@ -67,12 +48,11 @@ jobs:
           retention-days: 2
           overwrite: true
 
-  assemble:
-    needs: [plan, render]
+  merge:
+    needs: render
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
-      PARTS: ${{ needs.plan.outputs.parts }}
       TARGET: ${{ inputs.target }}
     steps:
       - uses: actions/checkout@v6
@@ -89,7 +69,9 @@ jobs:
       - name: Generate original audio and assemble
         run: |
           node sound.mjs
-          count=$(jq length <<< "$PARTS")
+          count=12
+          seconds=720
+          if [[ "$TARGET" == preview ]]; then count=1; seconds=30; fi
           for ((i=0; i<count; i++)); do
             file=$(printf 'pieces/part-%02d.mp4' "$i")
             test -s "$file"
@@ -98,13 +80,13 @@ jobs:
           output="Gold-$TARGET.mp4"
           ffmpeg -hide_banner -loglevel error -f concat -i list.txt \
             -i public/music.wav -i public/ambience.wav -i public/foley.wav \
-            -filter_complex "[1:a][2:a][3:a]amix=inputs=3:normalize=0,atrim=duration=$((count*30))[mix]" \
+            -filter_complex "[1:a][2:a][3:a]amix=inputs=3:normalize=0,atrim=duration=$seconds[mix]" \
             -map 0:v:0 -map '[mix]' -c:v copy -c:a aac -b:a 256k -movflags +faststart "$output"
-          ffprobe -v error -show_streams -of json "$output" | jq -e --argjson n "$count" '
+          ffprobe -v error -show_streams -of json "$output" | jq -e --argjson seconds "$seconds" '
             any(.streams[]; .codec_type=="video" and .width==1920 and .height==1080
-              and .r_frame_rate=="30/1" and (.nb_frames|tonumber)==($n*900))
+              and .r_frame_rate=="30/1" and (.nb_frames|tonumber)==($seconds*30))
             and any(.streams[]; .codec_type=="audio" and .codec_name=="aac"
-              and (((.duration|tonumber)-($n*30)) | fabs) < 0.1)'
+              and (((.duration|tonumber)-($seconds)) | fabs) < 0.1)'
       - uses: actions/upload-artifact@v6
         with:
           name: Gold-${{ inputs.target }}
