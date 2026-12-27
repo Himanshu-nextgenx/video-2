@@ -1,0 +1,11 @@
+export const gold = "#ffbd42",
+  brass = "#b17b39",
+  velvet = "#124740",
+  ruby = "#a40b24",
+  ink = "#191b21",
+  paper = "#ffecc9",
+  oak = "#794228",
+  silver = "#c6d1d5",
+  skin = "#b96e49",
+  glass = "#abcfd2",
+  blue = "#28445d";

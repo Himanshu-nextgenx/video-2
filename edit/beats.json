@@ -1,0 +1,908 @@
+[
+  {
+    "id": "1.01",
+    "title": "Blurred face behind display glass",
+    "startFrame": 0,
+    "endFrame": 300,
+    "cueFrames": [
+      0,
+      60,
+      120,
+      180,
+      240
+    ],
+    "label": "Dramatisation",
+    "sound": "Sliding glass and two metal taps. No music."
+  },
+  {
+    "id": "1.02",
+    "title": "Mother gestures across counter",
+    "startFrame": 300,
+    "endFrame": 540,
+    "cueFrames": [
+      300,
+      360,
+      420,
+      480
+    ],
+    "label": "—",
+    "sound": "Velvet rub and dry latch click."
+  },
+  {
+    "id": "1.03",
+    "title": "Track pouch through doorway",
+    "startFrame": 540,
+    "endFrame": 840,
+    "cueFrames": [
+      540,
+      615,
+      690,
+      765
+    ],
+    "label": "—",
+    "sound": "Street air and quiet instrumental pulse."
+  },
+  {
+    "id": "1.04",
+    "title": "Match coin rim to report line",
+    "startFrame": 840,
+    "endFrame": 1290,
+    "cueFrames": [
+      840,
+      930,
+      1020,
+      1110,
+      1200
+    ],
+    "label": "40–50% • Estimated conversion share / Metals Focus via WGC, 2023 [A]",
+    "sound": "Page rustle. Duck music at the number."
+  },
+  {
+    "id": "1.05",
+    "title": "Cut from hatch to coin sleeves",
+    "startFrame": 1290,
+    "endFrame": 1650,
+    "cueFrames": [
+      1290,
+      1380,
+      1470,
+      1560
+    ],
+    "label": "—",
+    "sound": "Pencil and quiet room ambience."
+  },
+  {
+    "id": "1.06",
+    "title": "Artisan releases tweezers",
+    "startFrame": 1650,
+    "endFrame": 2040,
+    "cueFrames": [
+      1650,
+      1746,
+      1845,
+      1944
+    ],
+    "label": "—",
+    "sound": "Interrupted scale beep."
+  },
+  {
+    "id": "2.01",
+    "title": "Street reflected in shop glass",
+    "startFrame": 2040,
+    "endFrame": 2340,
+    "cueFrames": [
+      2040,
+      2115,
+      2190,
+      2265
+    ],
+    "label": "—",
+    "sound": "Fan and cloth."
+  },
+  {
+    "id": "2.02",
+    "title": "Track pen",
+    "startFrame": 2340,
+    "endFrame": 2670,
+    "cueFrames": [
+      2340,
+      2424,
+      2505,
+      2586
+    ],
+    "label": "2 g • Example",
+    "sound": "Pen, sleeve and zipper."
+  },
+  {
+    "id": "2.03",
+    "title": "Track diary seam",
+    "startFrame": 2670,
+    "endFrame": 3000,
+    "cueFrames": [
+      2670,
+      2754,
+      2835,
+      2916
+    ],
+    "label": "—",
+    "sound": "Quiet room and distant clock."
+  },
+  {
+    "id": "2.04",
+    "title": "Overhead view of design and purchased sleeve",
+    "startFrame": 3000,
+    "endFrame": 3270,
+    "cueFrames": [
+      3000,
+      3066,
+      3135,
+      3204
+    ],
+    "label": "—",
+    "sound": "Pause music for the question."
+  },
+  {
+    "id": "2.05",
+    "title": "Show old and new tags at same height",
+    "startFrame": 3270,
+    "endFrame": 3570,
+    "cueFrames": [
+      3270,
+      3345,
+      3420,
+      3495
+    ],
+    "label": "Exchange terms / Making charges",
+    "sound": "Soft wooden tap."
+  },
+  {
+    "id": "2.06",
+    "title": "Show crease from coin in diary",
+    "startFrame": 3570,
+    "endFrame": 3870,
+    "cueFrames": [
+      3570,
+      3645,
+      3720,
+      3795
+    ],
+    "label": "—",
+    "sound": "Room air transitions to page turn."
+  },
+  {
+    "id": "2.07",
+    "title": "Brief page overview",
+    "startFrame": 3870,
+    "endFrame": 4260,
+    "cueFrames": [
+      3870,
+      3948,
+      4026,
+      4104,
+      4182
+    ],
+    "label": "43,305 households • Apr 2022–Mar 2023 / IGPC–PRICE [B]",
+    "sound": "Duck instrumental bed by 3 dB."
+  },
+  {
+    "id": "2.08",
+    "title": "Reveal researchers' interpretation",
+    "startFrame": 4260,
+    "endFrame": 4620,
+    "cueFrames": [
+      4260,
+      4350,
+      4440,
+      4530
+    ],
+    "label": "Why buy gold? / IGPC–PRICE [B]",
+    "sound": "Quiet paper rustle."
+  },
+  {
+    "id": "2.09",
+    "title": "Mother turns away from counter",
+    "startFrame": 4620,
+    "endFrame": 5010,
+    "cueFrames": [
+      4620,
+      4716,
+      4815,
+      4914
+    ],
+    "label": "—",
+    "sound": "Leaves and distant bell."
+  },
+  {
+    "id": "3.01",
+    "title": "Match floral border to report table",
+    "startFrame": 5010,
+    "endFrame": 5400,
+    "cueFrames": [
+      5010,
+      5088,
+      5166,
+      5244,
+      5322
+    ],
+    "label": "Bridal jewellery • 50–55% by weight / WGC, 2023 [C]",
+    "sound": "Soft metal chime."
+  },
+  {
+    "id": "3.02",
+    "title": "Bride adjusts sleeve in mirror",
+    "startFrame": 5400,
+    "endFrame": 5700,
+    "cueFrames": [
+      5400,
+      5475,
+      5550,
+      5625
+    ],
+    "label": "—",
+    "sound": "Pause music."
+  },
+  {
+    "id": "3.03",
+    "title": "Pass gift box between family members",
+    "startFrame": 5700,
+    "endFrame": 6030,
+    "cueFrames": [
+      5700,
+      5784,
+      5865,
+      5946
+    ],
+    "label": "—",
+    "sound": "Latch, fabric and courtyard air."
+  },
+  {
+    "id": "3.04",
+    "title": "Unfold travel brochure overhead",
+    "startFrame": 6030,
+    "endFrame": 6330,
+    "cueFrames": [
+      6030,
+      6105,
+      6180,
+      6255
+    ],
+    "label": "—",
+    "sound": "Paper and restrained pluck."
+  },
+  {
+    "id": "3.05",
+    "title": "Wrist rotates in sunlight",
+    "startFrame": 6330,
+    "endFrame": 6600,
+    "cueFrames": [
+      6330,
+      6396,
+      6465,
+      6534
+    ],
+    "label": "—",
+    "sound": "Fabric, switch and drawer."
+  },
+  {
+    "id": "3.06",
+    "title": "Wedding wrist in mirror",
+    "startFrame": 6600,
+    "endFrame": 6930,
+    "cueFrames": [
+      6600,
+      6684,
+      6765,
+      6846
+    ],
+    "label": "When? → Why?",
+    "sound": "Quiet pulse returns."
+  },
+  {
+    "id": "3.07",
+    "title": "Exit through window",
+    "startFrame": 6930,
+    "endFrame": 7320,
+    "cueFrames": [
+      6930,
+      7008,
+      7086,
+      7164,
+      7242
+    ],
+    "label": "—",
+    "sound": "Interior ambience opens into outdoor air."
+  },
+  {
+    "id": "4.01",
+    "title": "Cross doorway",
+    "startFrame": 7320,
+    "endFrame": 7620,
+    "cueFrames": [
+      7320,
+      7395,
+      7470,
+      7545
+    ],
+    "label": "—",
+    "sound": "Footsteps stop. Wind remains."
+  },
+  {
+    "id": "4.02",
+    "title": "Show both source estimate bounds",
+    "startFrame": 7620,
+    "endFrame": 7920,
+    "cueFrames": [
+      7620,
+      7695,
+      7770,
+      7845
+    ],
+    "label": "23,000–25,000 tonnes / Household estimate • WGC, 2023 [D]",
+    "sound": "Air only, no impact."
+  },
+  {
+    "id": "4.03",
+    "title": "Unroll tape over shoulder",
+    "startFrame": 7920,
+    "endFrame": 8250,
+    "cueFrames": [
+      7920,
+      8004,
+      8085,
+      8166
+    ],
+    "label": "—",
+    "sound": "Tape roll and lock."
+  },
+  {
+    "id": "4.04",
+    "title": "Begin with thin gold layer",
+    "startFrame": 8250,
+    "endFrame": 8580,
+    "cueFrames": [
+      8250,
+      8334,
+      8415,
+      8496
+    ],
+    "label": "Pure gold • Scale model [D,E]",
+    "sound": "Quiet low swell."
+  },
+  {
+    "id": "4.05",
+    "title": "Stop at lower bound",
+    "startFrame": 8580,
+    "endFrame": 8910,
+    "cueFrames": [
+      8580,
+      8664,
+      8745,
+      8826
+    ],
+    "label": "10.6–10.9 m per side [D,E]",
+    "sound": "One second of exposed wind."
+  },
+  {
+    "id": "4.06",
+    "title": "Match giant cube corner to 10 cm cube",
+    "startFrame": 8910,
+    "endFrame": 9240,
+    "cueFrames": [
+      8910,
+      8994,
+      9075,
+      9156
+    ],
+    "label": "1 litre ≈ 19.3 kg / Pure gold • RSC [E]",
+    "sound": "Muted heavy contact and beep."
+  },
+  {
+    "id": "4.07",
+    "title": "Match bright cube edge to coin on velvet",
+    "startFrame": 9240,
+    "endFrame": 9690,
+    "cueFrames": [
+      9240,
+      9354,
+      9465,
+      9576
+    ],
+    "label": "—",
+    "sound": "Air fades and one distant step."
+  },
+  {
+    "id": "5.01",
+    "title": "Raking light over embossed figure",
+    "startFrame": 9690,
+    "endFrame": 10020,
+    "cueFrames": [
+      9690,
+      9774,
+      9855,
+      9936
+    ],
+    "label": "—",
+    "sound": "Museum room tone."
+  },
+  {
+    "id": "5.02",
+    "title": "Reveal authentic Met catalogue",
+    "startFrame": 10020,
+    "endFrame": 10380,
+    "cueFrames": [
+      10020,
+      10110,
+      10200,
+      10290
+    ],
+    "label": "Chandragupta II • c. 376–414 CE / The Met [F]",
+    "sound": "Soft wooden resonance."
+  },
+  {
+    "id": "5.03",
+    "title": "Bow curve becomes modern sizing hoop",
+    "startFrame": 10380,
+    "endFrame": 10740,
+    "cueFrames": [
+      10380,
+      10470,
+      10560,
+      10650
+    ],
+    "label": "—",
+    "sound": "Opening metal chime returns."
+  },
+  {
+    "id": "5.04",
+    "title": "Adult daughter pulls old charm from bag",
+    "startFrame": 10740,
+    "endFrame": 11040,
+    "cueFrames": [
+      10740,
+      10815,
+      10890,
+      10965
+    ],
+    "label": "Years later",
+    "sound": "Zipper and metal tap."
+  },
+  {
+    "id": "5.05",
+    "title": "Remove sleeves from diary",
+    "startFrame": 11040,
+    "endFrame": 11370,
+    "cueFrames": [
+      11040,
+      11124,
+      11205,
+      11286
+    ],
+    "label": "Exchange credit • Example",
+    "sound": "Pen and receipt sliding."
+  },
+  {
+    "id": "5.06",
+    "title": "Seat red stone in setting",
+    "startFrame": 11370,
+    "endFrame": 11700,
+    "cueFrames": [
+      11370,
+      11454,
+      11535,
+      11616
+    ],
+    "label": "—",
+    "sound": "Fine scrape and soft click."
+  },
+  {
+    "id": "5.07",
+    "title": "Hard cut red reflection to appraisal lamp",
+    "startFrame": 11700,
+    "endFrame": 12090,
+    "cueFrames": [
+      11700,
+      11796,
+      11895,
+      11994
+    ],
+    "label": "Stone value excluded / RBI [I]",
+    "sound": "Complete interrupted scale beep."
+  },
+  {
+    "id": "6.01",
+    "title": "Scale settles at 12 g",
+    "startFrame": 12090,
+    "endFrame": 12390,
+    "cueFrames": [
+      12090,
+      12150,
+      12210,
+      12270,
+      12330
+    ],
+    "label": "12 g total • 2 g stone / Example",
+    "sound": "No music. Space for mental arithmetic."
+  },
+  {
+    "id": "6.02",
+    "title": "Label remaining alloy 10 g",
+    "startFrame": 12390,
+    "endFrame": 12720,
+    "cueFrames": [
+      12390,
+      12474,
+      12555,
+      12636
+    ],
+    "label": "10 g net metal → 22K916 [H]",
+    "sound": "Quiet focus ring movement."
+  },
+  {
+    "id": "6.03",
+    "title": "Leave cut surface for separate mathematical diagram",
+    "startFrame": 12720,
+    "endFrame": 12990,
+    "cueFrames": [
+      12720,
+      12786,
+      12855,
+      12924
+    ],
+    "label": "916 / 1,000 [H]",
+    "sound": "Soft granular sweep."
+  },
+  {
+    "id": "6.04",
+    "title": "Compress grid toward 0.916",
+    "startFrame": 12990,
+    "endFrame": 13290,
+    "cueFrames": [
+      12990,
+      13065,
+      13140,
+      13215
+    ],
+    "label": "10 g × 0.916 = 9.16 g",
+    "sound": "One confirmation tick."
+  },
+  {
+    "id": "6.05",
+    "title": "Show authentic BIS excerpt",
+    "startFrame": 13290,
+    "endFrame": 13560,
+    "cueFrames": [
+      13290,
+      13356,
+      13425,
+      13494
+    ],
+    "label": "Net weight / Purity • BIS [G]",
+    "sound": "Paper unfolding."
+  },
+  {
+    "id": "6.06",
+    "title": "Daughter raises shutter",
+    "startFrame": 13560,
+    "endFrame": 13920,
+    "cueFrames": [
+      13560,
+      13650,
+      13740,
+      13830
+    ],
+    "label": "Dramatisation",
+    "sound": "Shutter transitions to sewing rhythm."
+  },
+  {
+    "id": "6.07",
+    "title": "Follow tray through hatch",
+    "startFrame": 13920,
+    "endFrame": 14280,
+    "cueFrames": [
+      13920,
+      14010,
+      14100,
+      14190
+    ],
+    "label": "—",
+    "sound": "Quiet AC and rubber tray contact."
+  },
+  {
+    "id": "6.08",
+    "title": "Hold RBI paragraph 18",
+    "startFrame": 14280,
+    "endFrame": 14640,
+    "cueFrames": [
+      14280,
+      14370,
+      14460,
+      14550
+    ],
+    "label": "Gold value only / RBI • Para 18 [I]",
+    "sound": "Soft sliding sounds."
+  },
+  {
+    "id": "6.09",
+    "title": "Daughter reads terms",
+    "startFrame": 14640,
+    "endFrame": 15030,
+    "cueFrames": [
+      14640,
+      14718,
+      14796,
+      14874,
+      14952
+    ],
+    "label": "Repayment + interest → Auction risk on default [I]",
+    "sound": "Music off. Paper only."
+  },
+  {
+    "id": "6.10",
+    "title": "Pen pauses above unsigned agreement",
+    "startFrame": 15030,
+    "endFrame": 15480,
+    "cueFrames": [
+      15030,
+      15120,
+      15210,
+      15300,
+      15390
+    ],
+    "label": "—",
+    "sound": "Clock then quiet."
+  },
+  {
+    "id": "7.01",
+    "title": "Track storefronts",
+    "startFrame": 15480,
+    "endFrame": 15840,
+    "cueFrames": [
+      15480,
+      15570,
+      15660,
+      15750
+    ],
+    "label": "—",
+    "sound": "Bicycle chain bridges to paper."
+  },
+  {
+    "id": "7.02",
+    "title": "Volume bar contracts from fixed baseline",
+    "startFrame": 15840,
+    "endFrame": 16140,
+    "cueFrames": [
+      15840,
+      15915,
+      15990,
+      16065
+    ],
+    "label": "Volume −12% → INR value +38% / Jan–Sep 2026 YoY [J]",
+    "sound": "Two restrained beats."
+  },
+  {
+    "id": "7.03",
+    "title": "Show report date",
+    "startFrame": 16140,
+    "endFrame": 16470,
+    "cueFrames": [
+      16140,
+      16224,
+      16305,
+      16386
+    ],
+    "label": "Jan–Sep 2025 vs Jan–Sep 2026 / WGC [J]",
+    "sound": "Paper stop."
+  },
+  {
+    "id": "7.04",
+    "title": "Place five neutral pieces in a row",
+    "startFrame": 16470,
+    "endFrame": 16770,
+    "cueFrames": [
+      16470,
+      16545,
+      16620,
+      16695
+    ],
+    "label": "10 × ₹100 = ₹1,000 / Example",
+    "sound": "Two groups of soft taps."
+  },
+  {
+    "id": "7.05",
+    "title": "Hand removes two pieces",
+    "startFrame": 16770,
+    "endFrame": 17130,
+    "cueFrames": [
+      16770,
+      16860,
+      16950,
+      17040
+    ],
+    "label": "8 × ₹150 = ₹1,200 / Example",
+    "sound": "Short receipt motor."
+  },
+  {
+    "id": "7.06",
+    "title": "Clear example table",
+    "startFrame": 17130,
+    "endFrame": 17460,
+    "cueFrames": [
+      17130,
+      17214,
+      17295,
+      17376
+    ],
+    "label": "506.4 t → 443.9 t / India • Jan–Sep [J]",
+    "sound": "Quiet pulse returns."
+  },
+  {
+    "id": "7.07",
+    "title": "Bring benchmark footnote into focus",
+    "startFrame": 17460,
+    "endFrame": 17820,
+    "cueFrames": [
+      17460,
+      17550,
+      17640,
+      17730
+    ],
+    "label": "Demand value ≠ investor return [J]",
+    "sound": "Duck music at profit caveat."
+  },
+  {
+    "id": "7.08",
+    "title": "Reveal bar and coin row",
+    "startFrame": 17820,
+    "endFrame": 18150,
+    "cueFrames": [
+      17820,
+      17904,
+      17985,
+      18066
+    ],
+    "label": "Bars & coins 184.4 → 167.5 t / ETFs 19.7 → 28.8 t [J]",
+    "sound": "Short paper glide."
+  },
+  {
+    "id": "7.09",
+    "title": "Show coin tray",
+    "startFrame": 18150,
+    "endFrame": 18600,
+    "cueFrames": [
+      18150,
+      18240,
+      18330,
+      18420,
+      18510
+    ],
+    "label": "Jan–Sep • 2025 vs 2026 [J]",
+    "sound": "Only quiet room air."
+  },
+  {
+    "id": "8.01",
+    "title": "Turn October calendar page",
+    "startFrame": 18600,
+    "endFrame": 18990,
+    "cueFrames": [
+      18600,
+      18678,
+      18756,
+      18834,
+      18912
+    ],
+    "label": "MCX spot • Nov 2026 • −14% [K]",
+    "sound": "Two soft low notes."
+  },
+  {
+    "id": "8.02",
+    "title": "Show market feedback passage",
+    "startFrame": 18990,
+    "endFrame": 19380,
+    "cueFrames": [
+      18990,
+      19086,
+      19185,
+      19284
+    ],
+    "label": "Market feedback • 17 Dec 2026 [K]",
+    "sound": "Distant shop bell."
+  },
+  {
+    "id": "8.03",
+    "title": "Same price board reflected in glass",
+    "startFrame": 19380,
+    "endFrame": 19710,
+    "cueFrames": [
+      19380,
+      19464,
+      19545,
+      19626
+    ],
+    "label": "—",
+    "sound": "Brief quiet then fan."
+  },
+  {
+    "id": "8.04",
+    "title": "Jeweller moves heavier option toward budget sheet",
+    "startFrame": 19710,
+    "endFrame": 20040,
+    "cueFrames": [
+      19710,
+      19794,
+      19875,
+      19956
+    ],
+    "label": "—",
+    "sound": "Opening street air returns."
+  },
+  {
+    "id": "8.05",
+    "title": "Match tray curve to diary corner",
+    "startFrame": 20040,
+    "endFrame": 20400,
+    "cueFrames": [
+      20040,
+      20112,
+      20184,
+      20256,
+      20328
+    ],
+    "label": "—",
+    "sound": "Reverse opening zipper."
+  },
+  {
+    "id": "8.06",
+    "title": "Show original 2 g entry",
+    "startFrame": 20400,
+    "endFrame": 20730,
+    "cueFrames": [
+      20400,
+      20466,
+      20532,
+      20598,
+      20664
+    ],
+    "label": "2 g",
+    "sound": "Pages turn and music resolves."
+  },
+  {
+    "id": "8.07",
+    "title": "Hold prewritten English note as finger moves away. No additional cut.",
+    "startFrame": 20730,
+    "endFrame": 20820,
+    "cueFrames": [
+      20730
+    ],
+    "label": "Next time, one for you too.",
+    "sound": "Paper rustle then quiet."
+  },
+  {
+    "id": "8.08",
+    "title": "Red reflection on empty scale",
+    "startFrame": 20820,
+    "endFrame": 21240,
+    "cueFrames": [
+      20820,
+      20904,
+      20988,
+      21072,
+      21156
+    ],
+    "label": "—",
+    "sound": "Opening latch motif returns."
+  },
+  {
+    "id": "8.09",
+    "title": "Family exits frame",
+    "startFrame": 21240,
+    "endFrame": 21600,
+    "cueFrames": [
+      21240,
+      21330,
+      21420,
+      21510
+    ],
+    "label": "Domain of Why",
+    "sound": "Room air fades out."
+  }
+]

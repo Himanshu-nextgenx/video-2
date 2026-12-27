@@ -1,0 +1,115 @@
+name: Render Gold
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Output (full uses 24 cloud render jobs)
+        required: true
+        type: choice
+        default: preview
+        options: [preview, full]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    uses: ./.github/workflows/checks.yml
+
+  plan:
+    needs: checks
+    runs-on: ubuntu-24.04
+    outputs:
+      parts: ${{ steps.plan.outputs.parts }}
+    steps:
+      - id: plan
+        env:
+          TARGET: ${{ inputs.target }}
+        run: |
+          case "$TARGET" in
+            preview) echo 'parts=[0]' ;;
+            full) echo "parts=[$(seq -s, 0 23)]" ;;
+            *) exit 1 ;;
+          esac >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        part: ${{ fromJSON(needs.plan.outputs.parts) }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Render 900 silent frames
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          first=$((PART * 900))
+          last=$((first + 899))
+          file=$(printf 'part-%02d.mp4' "$PART")
+          ./node_modules/.bin/remotion render src/index.tsx Gold "$file" \
+            --frames="$first-$last" --codec=h264 --crf=17 --muted \
+            --gl=angle --concurrency=2 --timeout=120000
+      - uses: actions/upload-artifact@v6
+        with:
+          name: video-${{ matrix.part }}
+          path: part-*.mp4
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 2
+          overwrite: true
+
+  assemble:
+    needs: [plan, render]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PARTS: ${{ needs.plan.outputs.parts }}
+      TARGET: ${{ inputs.target }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: video-*
+          merge-multiple: true
+          path: pieces
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Generate original audio and assemble
+        run: |
+          node sound.mjs
+          count=$(jq length <<< "$PARTS")
+          for ((i=0; i<count; i++)); do
+            file=$(printf 'pieces/part-%02d.mp4' "$i")
+            test -s "$file"
+            echo "file '$file'" >> list.txt
+          done
+          output="Gold-$TARGET.mp4"
+          ffmpeg -hide_banner -loglevel error -f concat -i list.txt \
+            -i public/music.wav -i public/ambience.wav -i public/foley.wav \
+            -filter_complex "[1:a][2:a][3:a]amix=inputs=3:normalize=0,atrim=duration=$((count*30))[mix]" \
+            -map 0:v:0 -map '[mix]' -c:v copy -c:a aac -b:a 256k -movflags +faststart "$output"
+          ffprobe -v error -show_streams -of json "$output" | jq -e --argjson n "$count" '
+            any(.streams[]; .codec_type=="video" and .width==1920 and .height==1080
+              and .r_frame_rate=="30/1" and (.nb_frames|tonumber)==($n*900))
+            and any(.streams[]; .codec_type=="audio" and .codec_name=="aac"
+              and (((.duration|tonumber)-($n*30)) | fabs) < 0.1)'
+      - uses: actions/upload-artifact@v6
+        with:
+          name: Gold-${{ inputs.target }}
+          path: Gold-${{ inputs.target }}.mp4
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 7

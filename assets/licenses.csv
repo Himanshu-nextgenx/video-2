@@ -1,0 +1,10 @@
+asset,origin,terms
+Inter,@fontsource/inter,SIL OFL 1.1 see node_modules/@fontsource/inter/LICENSE
+Geometry and diagrams,project code,original procedural assets
+Audio,project code,original synthesis
+Archer reference,Met 1990.319.2,public domain - public/archer.jpg from https://images.metmuseum.org/CRDImages/as/web-large/1990_319_2.jpg
+Reports,script section 03,facts and limited WGC quotation for commentary - see research/rights.md
+
+Urbana Union,Library of Congress 1869-07-21,US public domain - public/urbana.jpg
+Footage,Pexels,see assets/footage.json and research/rights.md
+Later character head topology,https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj,CC0 MakeHuman Community core mesh - cropped head only in src/characters/head.json

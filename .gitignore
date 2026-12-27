@@ -1,0 +1,10 @@
+node_modules/
+public/plates/
+public/*.wav
+local-output/
+out/
+*.blend*
+__pycache__/
+.env*
+.cache/
+*.log

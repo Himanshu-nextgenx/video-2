@@ -1,0 +1,25 @@
+{
+  "name": "gold-doc",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio src/index.tsx",
+    "test": "node tests/check.mjs && node sound.mjs --check && tsc --noEmit",
+    "sync": "node timeline.mjs",
+    "stems": "node sound.mjs",
+    "prestart": "node sound.mjs --if-missing",
+    "verify:studio": "node tests/studio.mjs --clips && node tests/studio.mjs --all"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.5",
+    "@remotion/cli": "4.0.551",
+    "@types/react": "19.3.4",
+    "@types/three": "^0.188.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551",
+    "three": "^0.188.0",
+    "typescript": "7.1.2"
+  }
+}
